@@ -1,0 +1,33 @@
+{
+ "n": 3300,
+ "name": "Sequences Explorer",
+ "function": "explores arithmetic sequence term by term: nth term, running sum, average and what comes next",
+ "palette": "#38bdf8",
+ "layout": "dial",
+ "port": 33000,
+ "defaults": [
+  3.0,
+  1.0,
+  10.0,
+  1.0
+ ],
+ "result": [
+  12.0,
+  75.0,
+  7.5,
+  13.0
+ ],
+ "inputs": [
+  "First term",
+  "Step between terms",
+  "How many terms",
+  "Scale factor"
+ ],
+ "outputs": [
+  "Last term",
+  "Sum of terms",
+  "Average term",
+  "Next term"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 96 H44 V72 H70 V48 H106\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"9\"/></svg>"
+}
